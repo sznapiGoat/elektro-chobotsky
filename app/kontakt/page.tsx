@@ -78,7 +78,7 @@ export default function Kontakt() {
             Google nám pomůže víc než cokoli jiného.
           </p>
 
-          <h2 className="mt-12 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+          <h2 className="mt-12 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Kam jezdíme
           </h2>
           <ul className="mt-4 flex flex-wrap gap-x-2 gap-y-2">
@@ -98,7 +98,7 @@ export default function Kontakt() {
         </div>
 
         <div className="lg:col-span-7">
-          <div className="border border-line bg-paper-200 p-6 sm:p-8">
+          <div id="poptavka" className="scroll-mt-24 border border-line bg-paper-200 p-6 sm:p-8">
             <ContactForm />
           </div>
           <p className="mt-4 max-w-[52ch] text-[12.5px] leading-relaxed text-ink-500">

@@ -49,7 +49,7 @@ export function HeroSlider() {
   return (
     <section
       // Hero sahá až pod hlavičku, aby první obrazovka byla jedno barevné pole.
-      className="relative isolate -mt-16 overflow-hidden transition-colors duration-1000 ease-out"
+      className="on-dark relative isolate -mt-16 overflow-hidden transition-colors duration-700 ease-out"
       style={{ backgroundColor: `rgb(${tint})` }}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
@@ -64,7 +64,7 @@ export function HeroSlider() {
               key={slide.file}
               aria-hidden={i !== index}
               className={cn(
-                "absolute inset-0 transition-opacity duration-1000 ease-out",
+                "absolute inset-0 transition-opacity duration-700 ease-out",
                 i === index ? "opacity-100" : "opacity-0"
               )}
             >
@@ -105,17 +105,23 @@ export function HeroSlider() {
         <div className="relative flex h-full flex-col justify-between">
           <div className="shell flex flex-1 items-center pt-24">
             <div>
-              <h1 className="max-w-[22ch] text-[2.1rem] font-semibold leading-[1.06] tracking-[-0.025em] text-white sm:text-[2.9rem] lg:text-[3.5rem]">
+              <h1 className="rise max-w-[22ch] text-[2.1rem] font-semibold leading-[1.06] tracking-[-0.025em] text-white sm:text-[2.9rem] lg:text-[3.5rem]">
                 Elektroinstalace, hromosvody a revize
               </h1>
-              <p className="mt-5 max-w-[46ch] text-[15.5px] leading-[1.7] text-white/80 sm:text-[17px]">
-                Od roku 1995 ve Středočeském kraji a v Praze. Revize provádíme
-                na osvědčení Technické inspekce ČR.
+              <p
+                className="rise mt-5 max-w-[46ch] text-[15.5px] leading-[1.7] text-white/80 sm:text-[17px]"
+                style={{ "--i": 1 } as React.CSSProperties}
+              >
+                Od roku 1995 ve Středočeském kraji a&nbsp;v&nbsp;Praze. Revize
+                provádíme na osvědčení Technické inspekce ČR.
               </p>
-              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <div
+                className="rise mt-8 flex flex-wrap items-center gap-x-6 gap-y-3"
+                style={{ "--i": 2 } as React.CSSProperties}
+              >
                 <a
                   href={site.phoneHref}
-                  className="border border-white/30 bg-signal px-6 py-3.5 font-mono text-[17px] text-white transition-colors hover:border-white/60 hover:bg-signal-hover"
+                  className="press border border-white/30 bg-signal px-6 py-3.5 font-mono text-[17px] text-white hover:border-white/60 hover:bg-signal-hover"
                 >
                   {site.phone}
                 </a>
@@ -162,7 +168,7 @@ export function HeroSlider() {
                 </span>
               </div>
 
-              <ul className="-mx-1 flex min-w-0 snap-x gap-x-6 overflow-x-auto px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <ul className="-mx-1 flex min-w-0 snap-x max-sm:[mask-image:linear-gradient(to_right,#000_80%,transparent)] gap-x-6 overflow-x-auto px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 {heroSlides.map((slide, i) => (
                   <li key={slide.file} className="shrink-0 snap-start">
                     <button
@@ -223,7 +229,7 @@ function ArrowButton({
       type="button"
       onClick={onClick}
       aria-label={label}
-      className="flex h-11 w-11 items-center justify-center border border-white/45 text-[15px] text-white transition-colors hover:border-white hover:bg-white/10 sm:h-9 sm:w-9"
+      className="press flex h-11 w-11 items-center justify-center border border-white/45 text-[15px] text-white hover:border-white hover:bg-white/10 sm:h-9 sm:w-9"
     >
       <span aria-hidden>{glyph}</span>
     </button>

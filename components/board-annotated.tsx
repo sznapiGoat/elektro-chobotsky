@@ -60,7 +60,8 @@ export function BoardAnnotated() {
         </figure>
       </div>
 
-      <div className="lg:col-span-6">
+      {/* Na desktopu popis jede s fotkou, aby vedle ní nezůstalo prázdné místo. */}
+      <div className="lg:sticky lg:top-24 lg:col-span-6 lg:self-start">
         <div className="min-h-[9.5rem] border-t-2 border-signal pt-5">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div

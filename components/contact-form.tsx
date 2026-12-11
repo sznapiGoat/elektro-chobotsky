@@ -164,10 +164,10 @@ export function ContactForm() {
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "message-error" : "message-hint"}
             className={cn(
-              "w-full resize-y border bg-white px-3.5 py-3 text-[16px] text-ink placeholder:text-ink-300 focus:outline-none",
+              "w-full resize-y border bg-white px-3.5 py-3 text-[16px] text-ink placeholder:text-ink-300 transition-[border-color,box-shadow] duration-150 focus:outline-none focus:ring-1 focus:ring-inset",
               errors.message
-                ? "border-signal focus:border-signal"
-                : "border-line-strong focus:border-ink"
+                ? "border-signal focus:border-signal focus:ring-signal"
+                : "border-line-strong focus:border-ink focus:ring-ink"
             )}
           />
           {errors.message ? (
@@ -239,8 +239,8 @@ function Field({
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined}
         className={cn(
-          "h-12 w-full border bg-white px-3.5 text-[16px] text-ink placeholder:text-ink-300 focus:outline-none",
-          error ? "border-signal focus:border-signal" : "border-line-strong focus:border-ink"
+          "h-12 w-full border bg-white px-3.5 text-[16px] text-ink placeholder:text-ink-300 transition-[border-color,box-shadow] duration-150 focus:outline-none focus:ring-1 focus:ring-inset",
+          error ? "border-signal focus:border-signal focus:ring-signal" : "border-line-strong focus:border-ink focus:ring-ink"
         )}
       />
       {error ? (

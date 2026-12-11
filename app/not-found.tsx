@@ -17,7 +17,7 @@ export default function NotFound() {
 
       <div className="mt-10 grid gap-10 sm:grid-cols-2">
         <div>
-          <h2 className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+          <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Obory
           </h2>
           <ul className="mt-4 border-t border-line">
@@ -34,7 +34,7 @@ export default function NotFound() {
           </ul>
         </div>
         <div>
-          <h2 className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+          <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Stránky
           </h2>
           <ul className="mt-4 border-t border-line">

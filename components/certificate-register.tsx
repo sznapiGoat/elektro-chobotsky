@@ -21,16 +21,16 @@ export function CertificateRegister() {
   return (
     <div>
       <div className="hidden border-b border-line-strong pb-2.5 lg:grid lg:grid-cols-12 lg:gap-6">
-        <span className="col-span-1 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+        <span className="col-span-1 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
           List
         </span>
-        <span className="col-span-5 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+        <span className="col-span-5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
           Doklad
         </span>
-        <span className="col-span-3 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+        <span className="col-span-3 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
           Vydal
         </span>
-        <span className="col-span-3 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+        <span className="col-span-3 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
           Číslo a platnost
         </span>
       </div>

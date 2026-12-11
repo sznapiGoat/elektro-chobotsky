@@ -3,6 +3,7 @@ import { Golos_Text, Spline_Sans_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { CallBar } from "@/components/call-bar";
 import { site } from "@/lib/site";
 
 const sans = Golos_Text({
@@ -98,6 +99,7 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
+        <CallBar />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

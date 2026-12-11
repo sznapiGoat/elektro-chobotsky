@@ -25,6 +25,19 @@
     outline-offset: 2px;
   }
 
+  /* Nadpisy bez osamoceného slova na konci, odstavce bez vdovy. */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  figcaption {
+    text-wrap: pretty;
+  }
+
   /* Číslice v tabulkách a výčtech mají držet sloupec. */
   table,
   .tabular {
@@ -38,6 +51,28 @@
   }
 
   /* Odstavcový text stránky. Šířka řádku je pevná, aby se dal číst. */
+  /* Na fotografii by červený obrys zanikl. */
+  .on-dark :focus-visible {
+    outline-color: #fff;
+  }
+
+  /* Pevná odezva stisku: krátké zmenšení, bez poskakování. */
+  .press {
+    transition-property: color, background-color, border-color, transform;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .press:active {
+    transform: scale(0.97);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .press:active {
+      transform: none;
+    }
+  }
+
   .prose-list p {
     @apply text-[15.5px] leading-[1.75] text-ink-700;
   }
@@ -46,3 +81,33 @@
     @apply mt-4;
   }
 }
+
+/*
+ * Nástup hero: nadpis, podtitul, telefon. CSS místo JS, aby text
+ * nečekal na hydrataci a byl vidět, i když skript selže.
+ */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+.rise {
+  animation: rise 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
+@media (max-width: 767px) {
+  .rise {
+    animation-duration: 400ms;
+    animation-delay: calc(var(--i, 0) * 60ms);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+

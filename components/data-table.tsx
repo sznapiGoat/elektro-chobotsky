@@ -34,7 +34,7 @@ export function DataTable({
               {row.map((cell, j) =>
                 j === titleIndex ? null : (
                   <div key={j} className="grid grid-cols-[7.5rem_1fr] gap-3">
-                    <dt className="font-mono text-[10.5px] uppercase leading-5 tracking-[0.14em] text-ink-500">
+                    <dt className="font-mono text-[11px] uppercase leading-5 tracking-[0.14em] text-ink-500">
                       {head[j]}
                     </dt>
                     <dd className="text-[14px] leading-snug text-ink-700">{cell}</dd>
@@ -54,7 +54,7 @@ export function DataTable({
               {head.map((h) => (
                 <th
                   key={h}
-                  className="py-2.5 pr-6 font-mono text-[10.5px] font-normal uppercase tracking-[0.16em] text-ink-500"
+                  className="py-2.5 pr-6 font-mono text-[11px] font-normal uppercase tracking-[0.16em] text-ink-500"
                 >
                   {h}
                 </th>

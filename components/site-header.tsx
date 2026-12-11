@@ -76,7 +76,7 @@ export function SiteHeader() {
       <header
         onMouseLeave={closeServices}
         className={cn(
-          "sticky top-0 z-30 border-b transition-colors duration-500 ease-out",
+          "sticky top-0 z-30 border-b transition-colors duration-200 ease-out",
           overlay
             ? "border-white/15 bg-transparent"
             : "border-line bg-paper/95 backdrop-blur-[2px]"
@@ -223,7 +223,7 @@ export function SiteHeader() {
             ))}
             <a
               href={site.phoneHref}
-              className="mt-8 block bg-signal px-5 py-4 text-center font-mono text-base text-white"
+              className="press mt-8 block bg-signal px-5 py-4 text-center font-mono text-base text-white"
             >
               {site.phone}
             </a>

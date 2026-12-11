@@ -110,7 +110,7 @@ export default function Hromosvody() {
           <div className="border-t border-line lg:sticky lg:top-24">
             {margin.map((m) => (
               <div key={m.value} className="border-b border-line py-5">
-                <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
                   {m.label}
                 </p>
                 <p className="mt-1.5 font-mono text-[14px] text-ink">{m.value}</p>

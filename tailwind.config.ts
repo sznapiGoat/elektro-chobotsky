@@ -2,6 +2,8 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./lib/**/*.{ts,tsx}"],
+  // Hover jen na zařízeních s myší, na telefonu po ťuknutí nezůstane viset.
+  future: { hoverOnlyWhenSupported: true },
   theme: {
     extend: {
       colors: {
@@ -15,7 +17,8 @@ const config: Config = {
           DEFAULT: "#131A20",
           700: "#46535C",
           500: "#5F6B72",
-          300: "#9AA3A0",
+          // Nejsvětlejší text, pořád 4.5:1 i na paper-200.
+          300: "#606B68",
         },
         line: {
           DEFAULT: "#C6CCC9",

@@ -19,7 +19,7 @@ export function ServicesMenu({ onNavigate }: { onNavigate: () => void }) {
       animate={{ opacity: 1, y: 0 }}
       exit={reduce ? { opacity: 1 } : { opacity: 0, y: -8 }}
       transition={{ duration: reduce ? 0 : 0.16, ease: [0.16, 1, 0.3, 1] }}
-      className="absolute inset-x-0 top-16 hidden border-b border-line bg-paper shadow-[0_20px_44px_-30px_rgba(19,26,32,0.45)] lg:block"
+      className="absolute inset-x-0 top-16 hidden border-b border-line bg-paper lg:block"
     >
       <div className="shell grid grid-cols-5 gap-8 py-8">
         {fields.map((f) => {

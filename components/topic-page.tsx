@@ -130,7 +130,7 @@ export function TopicPage({ topic }: { topic: Topic }) {
       {siblings.length > 0 ? (
         <section className="border-t border-line bg-paper-200">
           <div className="shell py-12">
-            <h2 className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+            <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
               Další z oboru {field?.title.toLowerCase() ?? ""}
             </h2>
             <ul className="mt-5">

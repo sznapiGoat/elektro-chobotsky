@@ -39,7 +39,7 @@ export function TopicIndex({
 
   return (
     <nav aria-label="Obsah stránky">
-      <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
         Na této stránce
       </p>
       <ol className="mt-4 border-t border-line">

@@ -12,7 +12,8 @@ const pages = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-line bg-paper-200">
+    // Spodní odsazení na telefonu, aby patičku nepřekryla lišta Zavolat.
+    <footer className="border-t border-line bg-paper-200 pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
       <div className="shell grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="text-[15px] font-semibold text-ink">{site.name}</p>

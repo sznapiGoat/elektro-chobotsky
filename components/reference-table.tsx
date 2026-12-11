@@ -65,13 +65,13 @@ export function ReferenceTable() {
         <table className="mt-8 w-full border-collapse text-left">
           <thead>
             <tr className="border-b border-line-strong">
-              <th className="py-2.5 pr-6 font-mono text-[10.5px] font-normal uppercase tracking-[0.16em] text-ink-500">
+              <th className="py-2.5 pr-6 font-mono text-[11px] font-normal uppercase tracking-[0.16em] text-ink-500">
                 Objekt
               </th>
-              <th className="hidden py-2.5 pr-6 font-mono text-[10.5px] font-normal uppercase tracking-[0.16em] text-ink-500 sm:table-cell">
+              <th className="hidden py-2.5 pr-6 font-mono text-[11px] font-normal uppercase tracking-[0.16em] text-ink-500 sm:table-cell">
                 Místo
               </th>
-              <th className="hidden py-2.5 font-mono text-[10.5px] font-normal uppercase tracking-[0.16em] text-ink-500 md:table-cell">
+              <th className="hidden py-2.5 font-mono text-[11px] font-normal uppercase tracking-[0.16em] text-ink-500 md:table-cell">
                 Typ
               </th>
             </tr>
@@ -129,7 +129,7 @@ export function ReferenceTable() {
       {/* Náhled fotografie k objektu, na kterém je kurzor. */}
       <aside className="hidden lg:col-span-4 lg:block">
         <div className="lg:sticky lg:top-24">
-          <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-500">
+          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Náhled
           </p>
           {shown?.photo ? (
