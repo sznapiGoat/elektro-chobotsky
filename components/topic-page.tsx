@@ -90,10 +90,10 @@ export function TopicPage({ topic }: { topic: Topic }) {
             <span className="px-2 text-ink-300">/</span>
             <span className="text-ink-700">{topic.navTitle}</span>
           </p>
-          <h1 className="mt-6 max-w-[26ch] text-[1.85rem] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[2.4rem] lg:text-[2.75rem]">
+          <h1 className="mt-6 max-w-[26ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             {topic.title}
           </h1>
-          <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+          <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
             {topic.lead}
           </p>
         </div>
@@ -116,7 +116,7 @@ export function TopicPage({ topic }: { topic: Topic }) {
               <section>
                 <h2
                   id="caste-dotazy"
-                  className="scroll-mt-24 text-[1.3rem] font-semibold tracking-[-0.015em] text-ink"
+                  className="scroll-mt-24 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink"
                 >
                   Časté dotazy
                 </h2>
@@ -140,7 +140,7 @@ export function TopicPage({ topic }: { topic: Topic }) {
                     href={`/${s.field}/${s.slug}`}
                     className="group flex flex-col gap-1 py-4 sm:flex-row sm:items-baseline sm:gap-6"
                   >
-                    <span className="w-[16rem] shrink-0 text-[15.5px] font-semibold text-ink transition-colors group-hover:text-signal">
+                    <span className="w-[16rem] shrink-0 text-base font-semibold text-ink transition-colors group-hover:text-signal">
                       {s.navTitle}
                     </span>
                     <span className="text-[13.5px] leading-relaxed text-ink-500">
@@ -169,7 +169,7 @@ function BlockHeading({ text }: { text: string }) {
   return (
     <h2
       id={slugify(text)}
-      className="scroll-mt-24 text-[1.3rem] font-semibold tracking-[-0.015em] text-ink"
+      className="scroll-mt-24 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink"
     >
       {text}
     </h2>
@@ -183,7 +183,7 @@ function BlockView({ block }: { block: Block }) {
         {block.heading ? <BlockHeading text={block.heading} /> : null}
         <div className="mt-5 max-w-[62ch] space-y-4">
           {block.paragraphs.map((p) => (
-            <p key={p} className="text-[15.5px] leading-[1.75] text-ink-700">
+            <p key={p} className="text-base leading-[1.65] text-ink-700">
               {p}
             </p>
           ))}
@@ -200,7 +200,7 @@ function BlockView({ block }: { block: Block }) {
           {block.items.map((item) => (
             <li
               key={item}
-              className="grid grid-cols-[1.25rem_1fr] items-baseline gap-1 text-[15px] leading-[1.6] text-ink-700"
+              className="grid grid-cols-[1.25rem_1fr] items-baseline gap-1 text-base leading-[1.6] text-ink-700"
             >
               <span aria-hidden className="font-mono text-ink-300">
                 &middot;
@@ -229,7 +229,7 @@ function BlockView({ block }: { block: Block }) {
               <h3 className="text-[16px] font-semibold leading-snug text-ink">
                 {s.title}
               </h3>
-              <p className="max-w-[52ch] text-[14.5px] leading-[1.7] text-ink-700">
+              <p className="max-w-[52ch] text-base leading-[1.65] text-ink-700">
                 {s.text}
               </p>
             </li>
@@ -274,7 +274,7 @@ function BlockView({ block }: { block: Block }) {
 
   if (block.kind === "note") {
     return (
-      <p className="max-w-[62ch] border-l-2 border-signal pl-5 text-[14.5px] leading-[1.7] text-ink-700">
+      <p className="max-w-[62ch] border-l-2 border-signal pl-5 text-base leading-[1.65] text-ink-700">
         {block.text}
       </p>
     );

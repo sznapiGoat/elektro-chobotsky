@@ -23,7 +23,7 @@ export default function Kontakt() {
       {/* Telefon je největší prvek na stránce. */}
       <section className="border-b border-line">
         <div className="shell pb-12 pt-8 lg:pb-16">
-          <h1 className="text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+          <h1 className="text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             Kontakt
           </h1>
           <a
@@ -43,7 +43,7 @@ export default function Kontakt() {
 
       <div className="shell grid gap-14 py-14 lg:grid-cols-12 lg:gap-16 lg:py-20">
         <div className="lg:col-span-5">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             {site.name}
           </h2>
           <dl className="mt-6 border-t border-line">
@@ -53,11 +53,11 @@ export default function Kontakt() {
                 className="grid grid-cols-[9rem_1fr] gap-4 border-b border-line py-4"
               >
                 <dt className="text-[13.5px] text-ink-500">{d.label}</dt>
-                <dd className="text-[14.5px] leading-snug text-ink">{d.value}</dd>
+                <dd className="text-base leading-snug text-ink">{d.value}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-8 max-w-[42ch] text-[14.5px] leading-[1.7] text-ink-700">
+          <p className="mt-8 max-w-[42ch] text-base leading-[1.65] text-ink-700">
             Pokud voláme zpět, děje se to většinou mimo pracovní dobu na
             stavbě. Když se nedovoláte, napište zprávu a ozveme se.
           </p>

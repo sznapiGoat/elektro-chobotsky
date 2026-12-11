@@ -88,7 +88,7 @@ export function Lightbox({ items, index, onIndexChange }: LightboxProps) {
           </div>
 
           <div className="shrink-0 border-t border-line px-5 py-4 sm:px-8">
-            <p className="text-[14.5px] font-medium text-ink">{item?.title}</p>
+            <p className="text-base font-medium text-ink">{item?.title}</p>
             {item?.meta ? (
               <p className="mt-1 font-mono text-[12.5px] text-ink-500">{item.meta}</p>
             ) : null}
@@ -114,7 +114,7 @@ function NavButton({
       onClick={onClick}
       aria-label={label}
       className={cn(
-        "flex h-8 w-8 items-center justify-center border border-line-strong text-[15px] text-ink transition-colors hover:border-ink"
+        "flex h-8 w-8 items-center justify-center border border-line-strong text-base text-ink transition-colors hover:border-ink"
       )}
     >
       <span aria-hidden>{glyph}</span>

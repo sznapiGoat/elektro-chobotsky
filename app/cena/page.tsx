@@ -115,10 +115,10 @@ export default function Cena() {
     <>
       <section className="border-b border-line">
         <div className="shell pb-10 pt-8 lg:pb-14">
-          <h1 className="max-w-[22ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+          <h1 className="max-w-[22ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             Cena
           </h1>
-          <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+          <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
             Cenník tu nenajdete, protože u elektroinstalace nemá vypovídací
             hodnotu. Cena za zásuvku bez určení materiálu a bez znalosti
             objektu je číslo, které nikomu nepomůže. Tady je místo toho, co
@@ -128,7 +128,7 @@ export default function Cena() {
       </section>
 
       <section className="shell py-12 lg:py-16">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Co cenu určuje
         </h2>
         <DataTable
@@ -142,10 +142,10 @@ export default function Cena() {
       <section className="border-y border-line bg-paper-200">
         <div className="shell grid gap-12 py-12 lg:grid-cols-12 lg:gap-14 lg:py-16">
           <div className="lg:col-span-5">
-            <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+            <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
               Jak nabídka vypadá
             </h2>
-            <p className="mt-5 max-w-[44ch] text-[15px] leading-[1.7] text-ink-700">
+            <p className="mt-5 max-w-[44ch] text-base leading-[1.65] text-ink-700">
               Nabídku posíláme rozepsanou, abyste viděli, za co platíte, a
               mohli ji srovnat s jinou. Obsahuje tyhle části.
             </p>
@@ -155,7 +155,7 @@ export default function Cena() {
               {offerParts.map((part) => (
                 <li
                   key={part}
-                  className="grid grid-cols-[1.25rem_1fr] items-baseline gap-2 border-b border-line py-3.5 text-[15px] leading-snug text-ink-700"
+                  className="grid grid-cols-[1.25rem_1fr] items-baseline gap-2 border-b border-line py-3.5 text-base leading-snug text-ink-700"
                 >
                   <span aria-hidden className="font-mono text-ink-300">
                     &middot;
@@ -169,7 +169,7 @@ export default function Cena() {
       </section>
 
       <section className="shell py-12 lg:py-16">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Jak se k ceně dostanete
         </h2>
         <ol className="mt-8">
@@ -184,14 +184,14 @@ export default function Cena() {
               <h3 className="text-[16px] font-semibold leading-snug text-ink">
                 {s.title}
               </h3>
-              <p className="max-w-[54ch] text-[14.5px] leading-[1.7] text-ink-700">
+              <p className="max-w-[54ch] text-base leading-[1.65] text-ink-700">
                 {s.text}
               </p>
             </li>
           ))}
         </ol>
 
-        <p className="mt-10 max-w-[60ch] border-l-2 border-signal pl-5 text-[14.5px] leading-[1.7] text-ink-700">
+        <p className="mt-10 max-w-[60ch] border-l-2 border-signal pl-5 text-base leading-[1.65] text-ink-700">
           Konkrétní číslo dostanete až po prohlídce. Cokoli řečeného dřív by
           bylo věštění, které se pak stejně mění, a to nikdo nechce ani na
           jedné straně.
@@ -200,17 +200,17 @@ export default function Cena() {
 
       <section className="border-t border-line bg-paper-200">
         <div className="shell py-12 lg:py-16">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Na co si dát pozor u nabídek
           </h2>
-          <p className="mt-5 max-w-measure text-[15px] leading-[1.7] text-ink-700">
+          <p className="mt-5 max-w-measure text-base leading-[1.65] text-ink-700">
             Platí to i pro naši nabídku. Když v ní něco z toho chybí, ptejte se.
           </p>
           <div className="mt-8 grid gap-x-14 gap-y-8 sm:grid-cols-2">
             {warnings.map((w) => (
               <div key={w.title}>
-                <h3 className="text-[15.5px] font-semibold text-ink">{w.title}</h3>
-                <p className="mt-2 max-w-[46ch] text-[14.5px] leading-[1.7] text-ink-700">
+                <h3 className="text-base font-semibold text-ink">{w.title}</h3>
+                <p className="mt-2 max-w-[46ch] text-base leading-[1.65] text-ink-700">
                   {w.text}
                 </p>
               </div>
@@ -226,7 +226,7 @@ export default function Cena() {
       </section>
 
       <section className="shell py-12 lg:py-16">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Časté dotazy k ceně
         </h2>
         <FaqList items={faq} />

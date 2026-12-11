@@ -71,10 +71,10 @@ export function BoardAnnotated() {
               exit={reduce ? { opacity: 1 } : { opacity: 0, y: -8 }}
               transition={{ duration: reduce ? 0 : 0.28, ease: [0.16, 1, 0.3, 1] }}
             >
-              <h3 className="text-[1.2rem] font-semibold tracking-[-0.015em] text-ink">
+              <h3 className="text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.015em] text-ink">
                 {active.title}
               </h3>
-              <p className="mt-3 max-w-[54ch] text-[15px] leading-[1.7] text-ink-700">
+              <p className="mt-3 max-w-[54ch] text-base leading-[1.65] text-ink-700">
                 {active.text}
               </p>
             </motion.div>
@@ -91,7 +91,7 @@ export function BoardAnnotated() {
                   onClick={() => setActiveId(spot.id)}
                   aria-current={isActive}
                   className={cn(
-                    "grid w-full grid-cols-[2rem_1fr] items-baseline gap-2 py-3 text-left text-[14.5px] transition-colors",
+                    "grid w-full grid-cols-[2rem_1fr] items-baseline gap-2 py-3 text-left text-base transition-colors",
                     isActive ? "text-ink" : "text-ink-500 hover:text-ink"
                   )}
                 >

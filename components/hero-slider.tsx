@@ -97,7 +97,7 @@ export function HeroSlider() {
         */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(19_26_32/0.55)_0%,rgb(19_26_32/0.62)_45%,rgb(19_26_32/0.82)_100%)] sm:bg-[linear-gradient(100deg,rgb(19_26_32/0.82)_0%,rgb(19_26_32/0.6)_38%,rgb(19_26_32/0.12)_72%,rgb(19_26_32/0)_100%)]"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(16_20_26/0.55)_0%,rgb(16_20_26/0.62)_45%,rgb(16_20_26/0.82)_100%)] sm:bg-[linear-gradient(100deg,rgb(16_20_26/0.82)_0%,rgb(16_20_26/0.6)_38%,rgb(16_20_26/0.12)_72%,rgb(16_20_26/0)_100%)]"
         />
         <div
           aria-hidden
@@ -111,11 +111,11 @@ export function HeroSlider() {
         <div className="relative flex h-full flex-col justify-between">
           <div className="shell flex flex-1 items-center pt-24">
             <div>
-              <h1 className="rise max-w-[22ch] text-[2.1rem] font-semibold leading-[1.06] tracking-[-0.025em] text-white sm:text-[2.9rem] lg:text-[3.5rem]">
+              <h1 className="rise max-w-[20ch] text-[2.5rem] font-semibold leading-[1] tracking-[-0.035em] text-white sm:text-[3.5rem] lg:text-[4.5rem]">
                 Elektroinstalace, hromosvody a revize
               </h1>
               <p
-                className="rise mt-5 max-w-[46ch] text-[15.5px] leading-[1.7] text-white/80 sm:text-[17px]"
+                className="rise mt-5 max-w-[46ch] text-base leading-[1.65] text-white/85 sm:text-[18px]"
                 style={{ "--i": 1 } as React.CSSProperties}
               >
                 Od roku 1995 ve Středočeském kraji a&nbsp;v&nbsp;Praze. Revize
@@ -133,7 +133,7 @@ export function HeroSlider() {
                 </a>
                 <Link
                   href="/nabidka-sluzeb"
-                  className="text-[14.5px] text-white underline decoration-white/50 underline-offset-4 transition-colors hover:decoration-signal"
+                  className="text-base text-white underline decoration-white/50 underline-offset-4 transition-colors hover:decoration-signal"
                 >
                   Nabídka služeb
                 </Link>
@@ -237,7 +237,7 @@ function ArrowButton({
       type="button"
       onClick={onClick}
       aria-label={label}
-      className="press flex h-11 w-11 items-center justify-center border border-white/45 text-[15px] text-white hover:border-white hover:bg-white/10 sm:h-9 sm:w-9"
+      className="press flex h-11 w-11 items-center justify-center border border-white/45 text-base text-white hover:border-white hover:bg-white/10 sm:h-9 sm:w-9"
     >
       <span aria-hidden>{glyph}</span>
     </button>

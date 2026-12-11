@@ -15,14 +15,14 @@ export default function Fotogalerie() {
       <section className="border-b border-line">
         <div className="shell pb-10 pt-8">
           <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
-            <h1 className="text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+            <h1 className="text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
               Fotogalerie
             </h1>
             <p className="font-mono text-[13px] text-ink-500">
               {allPhotos.length} fotografií
             </p>
           </div>
-          <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+          <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
             Snímky z dokončených instalací, rozdělené podle typu objektu.
             Kliknutím se fotografie otevře v plné velikosti, mezi snímky se dá
             přecházet klávesami.

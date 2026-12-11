@@ -18,7 +18,7 @@ export default function Home() {
       {/* Obory jako obsah, ne jako mřížka karet. */}
       <section className="shell py-16 lg:py-20">
         <Reveal>
-          <h2 className="text-[1.6rem] font-semibold tracking-[-0.02em] text-ink sm:text-[2rem]">
+          <h2 className="h-section">
             Co děláme
           </h2>
           <ul className="mt-8 border-b border-line">
@@ -26,12 +26,12 @@ export default function Home() {
               <li key={f.slug} className="border-t border-line">
                 <Link
                   href={`/${f.slug}`}
-                  className="group grid gap-2 py-6 transition-colors hover:bg-paper-200 sm:grid-cols-12 sm:items-baseline sm:gap-6 sm:px-2"
+                  className="group grid gap-2 py-6 transition-colors hover:bg-paper-200 sm:grid-cols-12 sm:items-baseline sm:gap-6 sm:px-2 sm:py-8"
                 >
-                  <span className="text-[1.35rem] font-semibold leading-tight tracking-[-0.015em] text-ink transition-colors group-hover:text-signal sm:col-span-4 sm:text-[1.5rem]">
+                  <span className="font-display text-[1.5rem] font-semibold leading-[1.05] tracking-[-0.025em] text-ink transition-colors group-hover:text-signal sm:col-span-4 sm:text-[2rem]">
                     {f.title}
                   </span>
-                  <span className="text-[14.5px] leading-relaxed text-ink-700 sm:col-span-7">
+                  <span className="text-base leading-relaxed text-ink-700 sm:col-span-7">
                     {f.lead}
                   </span>
                   <span
@@ -50,10 +50,10 @@ export default function Home() {
       {/* Popsaná fotografie rozvaděče. Laikovi vysvětlí, co v té skříni je. */}
       <section className="border-t border-line">
         <Reveal className="shell py-16 lg:py-20">
-          <h2 className="max-w-[26ch] text-[1.6rem] font-semibold tracking-[-0.02em] text-ink sm:text-[2rem]">
+          <h2 className="max-w-[26ch] h-section">
             Co je v rozvaděči
           </h2>
-          <p className="mt-5 max-w-measure text-[15px] leading-[1.7] text-ink-700">
+          <p className="mt-5 max-w-measure text-base leading-[1.65] text-ink-700">
             Skříň, kterou většina lidí zavře a doufá, že to vydrží. Tady je
             rozebraná na části, které na ní při revizi kontrolujeme.
           </p>
@@ -67,7 +67,7 @@ export default function Home() {
       <section className="border-y border-line bg-paper-200 py-14 lg:py-16">
         <Reveal>
           <div className="shell flex flex-wrap items-baseline justify-between gap-4 pb-8">
-            <h2 className="text-[1.6rem] font-semibold tracking-[-0.02em] text-ink sm:text-[2rem]">
+            <h2 className="h-section">
               Z realizací
             </h2>
             <Link
@@ -95,7 +95,7 @@ export default function Home() {
       <section className="shell py-16 lg:py-20">
         <Reveal>
           <div className="flex flex-wrap items-baseline justify-between gap-4">
-            <h2 className="text-[1.6rem] font-semibold tracking-[-0.02em] text-ink sm:text-[2rem]">
+            <h2 className="h-section">
               Oprávnění
             </h2>
             <Link
@@ -127,7 +127,7 @@ export default function Home() {
       <section className="border-t border-line">
         <Reveal className="shell py-16 lg:py-20">
           <div className="flex flex-wrap items-baseline justify-between gap-4">
-            <h2 className="text-[1.6rem] font-semibold tracking-[-0.02em] text-ink sm:text-[2rem]">
+            <h2 className="h-section">
               Kde jsme pracovali
             </h2>
             <Link
@@ -139,7 +139,7 @@ export default function Home() {
           </div>
           <ul className="mt-8 grid gap-x-10 gap-y-3 sm:grid-cols-2">
             {preview.map((r) => (
-              <li key={r.name} className="text-[15px] leading-snug text-ink-700">
+              <li key={r.name} className="text-base leading-snug text-ink-700">
                 {r.name}
                 {r.place ? <span className="text-ink-500">, {r.place}</span> : null}
               </li>

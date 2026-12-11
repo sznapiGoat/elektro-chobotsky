@@ -7,13 +7,14 @@ import { site } from "@/lib/site";
  */
 export function ContactStrip({ question }: { question: string }) {
   return (
-    <section className="border-t border-line bg-paper-200">
-      <div className="shell flex flex-col gap-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-[46ch] text-[15px] leading-relaxed text-ink-700">
+    // Jediná tmavá plocha pod hero, ocelová modř z palety Řemesla.
+    <section className="on-dark bg-steel text-white">
+      <div className="shell flex flex-col gap-6 py-12 sm:flex-row sm:items-center sm:justify-between lg:py-16">
+        <p className="max-w-[46ch] text-base leading-relaxed text-white/85 sm:text-[18px]">
           {question}{" "}
           <Link
             href="/kontakt"
-            className="text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-signal"
+            className="text-white underline decoration-white/40 underline-offset-4 transition-colors hover:decoration-white"
           >
             Nebo napište
           </Link>
@@ -21,7 +22,7 @@ export function ContactStrip({ question }: { question: string }) {
         </p>
         <a
           href={site.phoneHref}
-          className="font-mono text-3xl leading-none text-ink transition-colors hover:text-signal sm:text-[2.25rem]"
+          className="press font-mono text-[2.5rem] leading-none tracking-[-0.02em] text-white hover:text-white/80 sm:text-[3.5rem]"
         >
           {site.phone}
         </a>

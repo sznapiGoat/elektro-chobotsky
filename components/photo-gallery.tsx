@@ -28,7 +28,7 @@ export function PhotoGallery() {
       {photoGroups.map((group) => (
         <section key={group.title}>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line-strong pb-3">
-            <h2 className="text-[1.2rem] font-semibold tracking-[-0.015em] text-ink">
+            <h2 className="text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.015em] text-ink">
               {group.title}
             </h2>
             <span className="font-mono text-[12.5px] text-ink-500">

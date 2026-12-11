@@ -59,7 +59,7 @@ export default function Elektroinstalace() {
 
       {/* Postup zakázky jako svislá osa, ne mřížka karet. */}
       <section className="shell py-14 lg:py-20">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Jak zakázka běží
         </h2>
 
@@ -75,7 +75,7 @@ export default function Elektroinstalace() {
               <h3 className="text-[16.5px] font-semibold leading-snug text-ink">
                 {s.title}
               </h3>
-              <p className="max-w-[54ch] text-[15px] leading-[1.7] text-ink-700">
+              <p className="max-w-[54ch] text-base leading-[1.65] text-ink-700">
                 {s.text}
               </p>
             </li>
@@ -103,10 +103,10 @@ export default function Elektroinstalace() {
       <section className="shell py-14 lg:py-16">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+            <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
               Pro koho pracujeme
             </h2>
-            <p className="mt-5 max-w-[46ch] text-[15px] leading-[1.7] text-ink-700">
+            <p className="mt-5 max-w-[46ch] text-base leading-[1.65] text-ink-700">
               Obce a jejich budovy, výrobní a skladové haly, provozovny
               a prodejny, rodinné a bytové domy. Rozsah zakázek jde od výměny
               rozvaděče po elektroinstalaci celé haly.
@@ -119,7 +119,7 @@ export default function Elektroinstalace() {
                   key={r.name}
                   className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-t border-line py-3.5"
                 >
-                  <span className="text-[15px] text-ink-700">{r.name}</span>
+                  <span className="text-base text-ink-700">{r.name}</span>
                   <span className="font-mono text-[12.5px] text-ink-500">{r.place}</span>
                 </li>
               ))}
@@ -136,7 +136,7 @@ export default function Elektroinstalace() {
 
       <section className="border-t border-line bg-paper-200 py-14">
         <div className="shell pb-8">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Z realizací
           </h2>
         </div>

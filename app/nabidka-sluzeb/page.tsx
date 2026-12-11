@@ -15,10 +15,10 @@ export default function NabidkaSluzeb() {
     <>
       <section className="border-b border-line">
         <div className="shell pb-12 pt-8 lg:pb-16">
-          <h1 className="max-w-[26ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+          <h1 className="max-w-[26ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             Nabídka služeb
           </h1>
-          <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+          <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
             Výčet níže je úplný a odpovídá tomu, na co máme živnostenská
             oprávnění. Podrobnosti ke každému oboru najdete na jeho stránce.
           </p>
@@ -27,7 +27,7 @@ export default function NabidkaSluzeb() {
 
       <div className="shell grid gap-14 py-14 lg:grid-cols-12 lg:gap-16 lg:py-20">
         <div className="lg:col-span-7">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Firma Chobotský nabízí tyto služby
           </h2>
 
@@ -42,7 +42,7 @@ export default function NabidkaSluzeb() {
                 </span>
                 <Link
                   href={`/${s.field}`}
-                  className="text-[15.5px] leading-snug text-ink-700 transition-colors hover:text-signal"
+                  className="text-base leading-snug text-ink-700 transition-colors hover:text-signal"
                 >
                   {s.text}
                 </Link>
@@ -50,7 +50,7 @@ export default function NabidkaSluzeb() {
             ))}
           </ol>
 
-          <p className="mt-8 max-w-measure text-[14.5px] leading-relaxed text-ink-500">
+          <p className="mt-8 max-w-measure text-base leading-relaxed text-ink-500">
             Objekt zvládneme kompletně, od přípojky nízkého napětí přes
             hromosvod a zabezpečení až po revizní zprávu. Působíme
             {site.areaIn}.
@@ -70,7 +70,7 @@ export default function NabidkaSluzeb() {
                     className="group block py-4 transition-colors hover:bg-paper-200 sm:px-2"
                   >
                     <span className="flex items-baseline justify-between gap-4">
-                      <span className="text-[15.5px] font-semibold text-ink transition-colors group-hover:text-signal">
+                      <span className="text-base font-semibold text-ink transition-colors group-hover:text-signal">
                         {f.title}
                       </span>
                       <span

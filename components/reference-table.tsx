@@ -92,7 +92,7 @@ export function ReferenceTable() {
                   r.photo ? "hover:bg-paper-200" : ""
                 )}
               >
-                <td className="py-4 pr-6 text-[15px] leading-snug text-ink">
+                <td className="py-4 pr-6 text-base leading-snug text-ink">
                   <span className="flex items-baseline gap-2">
                     {r.name}
                     {r.photo ? (
@@ -120,7 +120,7 @@ export function ReferenceTable() {
         </table>
 
         {rows.length === 0 ? (
-          <p className="py-10 text-[15px] text-ink-500">
+          <p className="py-10 text-base text-ink-500">
             V této kategorii nemáme uvedenou žádnou realizaci.
           </p>
         ) : null}

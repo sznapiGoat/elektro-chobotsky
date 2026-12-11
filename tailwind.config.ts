@@ -7,31 +7,37 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Papír technického listu, studená neutrální škála.
+        // Paleta Řemesla z web-starter/template. Teplý papír, skoro černý inkoust.
         paper: {
-          DEFAULT: "#F2F3F1",
-          200: "#E9EBE8",
-          300: "#DFE2DE",
+          DEFAULT: "#F4F4F1",
+          200: "#EAEAE4",
+          300: "#E0E0D8",
         },
         ink: {
-          DEFAULT: "#131A20",
-          700: "#46535C",
-          500: "#5F6B72",
-          // Nejsvětlejší text, pořád 4.5:1 i na paper-200.
-          300: "#606B68",
+          DEFAULT: "#10141A",
+          700: "#3A424B",
+          // Popisky. Oba odstíny drží 4.5:1 i na paper-200.
+          500: "#59626D",
+          300: "#5F6873",
         },
         line: {
-          DEFAULT: "#C6CCC9",
-          strong: "#A4ACA9",
+          DEFAULT: "rgba(16, 20, 26, 0.14)",
+          strong: "rgba(16, 20, 26, 0.26)",
+        },
+        // Sekundární plocha: tmavý kontaktní pruh. Nikdy na tlačítka.
+        steel: {
+          DEFAULT: "#2E4F6E",
+          deep: "#20394F",
         },
         // Jediný akcent. Signální červená jako na štítcích rozvaděčů.
         signal: {
-          DEFAULT: "#A82F26",
-          hover: "#8E241C",
-          soft: "#F4E7E5",
+          DEFAULT: "#C0342B",
+          hover: "#9E2620",
+          soft: "#F6E6E4",
         },
       },
       fontFamily: {
+        display: ["var(--font-display)", "system-ui", "sans-serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },

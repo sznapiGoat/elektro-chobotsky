@@ -54,7 +54,7 @@ export function CertificateRegister() {
               </span>
 
               <span className="lg:col-span-5">
-                <span className="block text-[15px] font-medium leading-snug text-ink transition-colors group-hover:text-signal">
+                <span className="block text-base font-medium leading-snug text-ink transition-colors group-hover:text-signal">
                   {c.title}
                 </span>
                 <span className="mt-1.5 block text-[13px] text-ink-500 lg:hidden">

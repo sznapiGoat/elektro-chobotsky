@@ -44,7 +44,7 @@ export default function Hromosvody() {
       <div className="shell grid gap-14 py-14 lg:grid-cols-12 lg:gap-16 lg:py-20">
         {/* Úzký textový sloupec, aby se stránka dala číst jako technický list. */}
         <div className="prose-list lg:col-span-7">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Z čeho se ochrana skládá
           </h2>
           <div className="mt-5 max-w-[62ch]">
@@ -64,7 +64,7 @@ export default function Hromosvody() {
             </p>
           </div>
 
-          <h2 className="mt-14 text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="mt-14 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Opravy a doplnění
           </h2>
           <div className="mt-5 max-w-[62ch]">
@@ -77,7 +77,7 @@ export default function Hromosvody() {
             </p>
           </div>
 
-          <h2 className="mt-14 text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="mt-14 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Revize hromosvodů
           </h2>
           <div className="mt-5 max-w-[62ch]">
@@ -94,7 +94,7 @@ export default function Hromosvody() {
             </p>
           </div>
 
-          <p className="mt-10 max-w-[62ch] text-[14.5px] leading-relaxed text-ink-500">
+          <p className="mt-10 max-w-[62ch] text-base leading-relaxed text-ink-500">
             Doklady k oprávněním jsou na stránce{" "}
             <Link
               href="/certifikaty"
@@ -125,7 +125,7 @@ export default function Hromosvody() {
 
       <section className="border-t border-line bg-paper-200 py-14">
         <div className="shell pb-8">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Objekty, na kterých jsme pracovali
           </h2>
         </div>

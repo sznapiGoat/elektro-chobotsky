@@ -50,7 +50,7 @@ export default function ZabezpecovaciSystemy() {
         </div>
 
         <div className="prose-list lg:col-span-7">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Co montujeme
           </h2>
           <div className="mt-5 max-w-[58ch]">
@@ -68,7 +68,7 @@ export default function ZabezpecovaciSystemy() {
             </p>
           </div>
 
-          <h2 className="mt-14 text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="mt-14 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Proč je potřeba koncese
           </h2>
           <div className="mt-5 max-w-[58ch]">
@@ -85,7 +85,7 @@ export default function ZabezpecovaciSystemy() {
             </p>
           </div>
 
-          <h2 className="mt-14 text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="mt-14 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Rozšíření a servis
           </h2>
           <div className="mt-5 max-w-[58ch]">
@@ -101,7 +101,7 @@ export default function ZabezpecovaciSystemy() {
 
       <section className="border-t border-line bg-paper-200 py-14">
         <div className="shell pb-8">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Objekty, kde jsme dělali slaboproud
           </h2>
         </div>

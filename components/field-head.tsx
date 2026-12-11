@@ -18,10 +18,10 @@ export function FieldHead({
           <span className="px-2 text-ink-300">/</span>
           <span className="text-ink-700">{title}</span>
         </p>
-        <h1 className="mt-6 max-w-[20ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+        <h1 className="mt-6 max-w-[20ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
           {title}
         </h1>
-        <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+        <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
           {lead}
         </p>
       </div>

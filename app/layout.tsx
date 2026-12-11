@@ -1,18 +1,27 @@
 import type { Metadata } from "next";
-import { Golos_Text, Spline_Sans_Mono } from "next/font/google";
+import { Gabarito, IBM_Plex_Mono, Public_Sans } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { CallBar } from "@/components/call-bar";
 import { site } from "@/lib/site";
 
-const sans = Golos_Text({
+// Písma Řemesla z web-starter/template: grotesk s charakterem na nadpisy,
+// klidný text, mono jen na telefon, čísla dokladů a normy.
+const display = Gabarito({
+  subsets: ["latin", "latin-ext"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const sans = Public_Sans({
   subsets: ["latin", "latin-ext"],
   variable: "--font-sans",
   display: "swap",
 });
 
-const mono = Spline_Sans_Mono({
+const mono = IBM_Plex_Mono({
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500"],
   variable: "--font-mono",
@@ -87,7 +96,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="cs">
-      <body className={`${sans.variable} ${mono.variable} flex min-h-[100dvh] flex-col`}>
+      <body className={`${display.variable} ${sans.variable} ${mono.variable} flex min-h-[100dvh] flex-col`}>
         <a
           href="#obsah"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:border focus:border-ink focus:bg-paper focus:px-4 focus:py-2 focus:text-[14px] focus:text-ink"

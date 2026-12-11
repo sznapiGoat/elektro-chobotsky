@@ -18,10 +18,10 @@ export default function ONas() {
     <>
       <section className="border-b border-line">
         <div className="shell pb-12 pt-8 lg:pb-16">
-          <h1 className="max-w-[22ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.6rem] lg:text-[3rem]">
+          <h1 className="max-w-[22ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             O nás
           </h1>
-          <p className="mt-6 max-w-measure text-[17px] leading-[1.7] text-ink">
+          <p className="mt-6 max-w-measure text-[17px] leading-[1.65] text-ink">
             {site.about}
           </p>
         </div>
@@ -61,7 +61,7 @@ export default function ONas() {
         </aside>
 
         <div className="prose-list lg:col-span-8">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Jak pracujeme
           </h2>
           <div className="mt-5 max-w-[62ch]">
@@ -84,7 +84,7 @@ export default function ONas() {
             </p>
           </div>
 
-          <h2 className="mt-14 text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="mt-14 text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Na co máme oprávnění
           </h2>
           <div className="mt-5 max-w-[62ch]">

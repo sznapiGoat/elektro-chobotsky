@@ -18,7 +18,7 @@ export function FieldFooterNav({ current }: { current: string }) {
                 href={`/${f.slug}`}
                 className="group flex flex-col gap-1 py-4 transition-colors hover:bg-paper-200 sm:flex-row sm:items-baseline sm:gap-6"
               >
-                <span className="w-[15rem] shrink-0 text-[15.5px] font-semibold text-ink transition-colors group-hover:text-signal">
+                <span className="w-[15rem] shrink-0 text-base font-semibold text-ink transition-colors group-hover:text-signal">
                   {f.title}
                 </span>
                 <span className="text-[13.5px] leading-relaxed text-ink-500">

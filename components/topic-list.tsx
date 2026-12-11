@@ -9,7 +9,7 @@ export function TopicList({ field }: { field: string }) {
   return (
     <section className="border-b border-line bg-paper-200">
       <div className="shell py-12">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Podrobněji
         </h2>
         <ul className="mt-6">

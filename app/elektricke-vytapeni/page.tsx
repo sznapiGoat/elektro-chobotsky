@@ -62,10 +62,10 @@ export default function ElektrickeVytapeni() {
 
       {/* Srovnání variant jako tabulka, ne jako karty. */}
       <section className="shell py-14 lg:py-20">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Varianty a co k nim patří
         </h2>
-        <p className="mt-5 max-w-measure text-[15px] leading-[1.7] text-ink-700">
+        <p className="mt-5 max-w-measure text-base leading-[1.65] text-ink-700">
           Volba záleží na tom, jak se v objektu topí dnes a jaký má přípojka
           příkon. Než něco navrhneme, podíváme se na rozvaděč.
         </p>
@@ -77,7 +77,7 @@ export default function ElektrickeVytapeni() {
           rows={variants.map((v) => [v.name, v.use, v.need])}
         />
 
-        <p className="mt-10 max-w-[60ch] border-l-2 border-signal pl-5 text-[14.5px] leading-[1.7] text-ink-700">
+        <p className="mt-10 max-w-[60ch] border-l-2 border-signal pl-5 text-base leading-[1.65] text-ink-700">
           Topné kabely se pokládají jednou a na desítky let. Skladbu podlahy
           nebo uchycení v okapu je proto potřeba vyřešit ještě před tím, než
           přijde pokrývač nebo obkladač.
@@ -86,7 +86,7 @@ export default function ElektrickeVytapeni() {
 
       <section className="border-t border-line bg-paper-200 py-14">
         <div className="shell pb-8">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Z realizací
           </h2>
         </div>

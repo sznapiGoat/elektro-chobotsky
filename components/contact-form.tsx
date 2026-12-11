@@ -82,10 +82,10 @@ export function ContactForm() {
   if (status === "sent") {
     return (
       <div>
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Poptávka odešla
         </h2>
-        <p className="mt-4 max-w-[46ch] text-[15px] leading-[1.7] text-ink-700">
+        <p className="mt-4 max-w-[46ch] text-base leading-[1.65] text-ink-700">
           Ozveme se na kontakt, který jste uvedli. Když to spěchá, zavolejte
           rovnou, telefon bereme i ze stavby.
         </p>
@@ -113,10 +113,10 @@ export function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate>
-      <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+      <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
         Napište nám
       </h2>
-      <p className="mt-3 max-w-[46ch] text-[14.5px] leading-relaxed text-ink-700">
+      <p className="mt-3 max-w-[46ch] text-base leading-relaxed text-ink-700">
         Popište, o jaký objekt jde a co potřebujete. Ozveme se na uvedený
         kontakt. Rychlejší je zavolat.
       </p>

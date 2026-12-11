@@ -7,10 +7,10 @@ export default function NotFound() {
   return (
     <section className="shell py-20 lg:py-28">
       <p className="font-mono text-[12.5px] text-ink-500">Chyba 404</p>
-      <h1 className="mt-5 max-w-[20ch] text-[2rem] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[2.6rem]">
+      <h1 className="mt-5 max-w-[20ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
         Tuhle stránku tu nemáme
       </h1>
-      <p className="mt-5 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+      <p className="mt-5 max-w-measure text-[16px] leading-[1.65] text-ink-700">
         Adresa nejspíš vede na starou verzi webu nebo v ní chybí písmeno.
         Zkuste některou ze stránek níže, nebo rovnou zavolejte.
       </p>
@@ -25,7 +25,7 @@ export default function NotFound() {
               <li key={f.slug} className="border-b border-line">
                 <Link
                   href={`/${f.slug}`}
-                  className="block py-3 text-[15px] text-ink-700 transition-colors hover:text-signal"
+                  className="block py-3 text-base text-ink-700 transition-colors hover:text-signal"
                 >
                   {f.title}
                 </Link>
@@ -42,7 +42,7 @@ export default function NotFound() {
               <li key={n.href} className="border-b border-line">
                 <Link
                   href={n.href}
-                  className="block py-3 text-[15px] text-ink-700 transition-colors hover:text-signal"
+                  className="block py-3 text-base text-ink-700 transition-colors hover:text-signal"
                 >
                   {n.label}
                 </Link>

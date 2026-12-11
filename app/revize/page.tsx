@@ -104,7 +104,7 @@ export default function Revize() {
                 className="grid gap-2 border-t border-line-strong py-5 last:border-b sm:grid-cols-12 sm:gap-6"
               >
                 <dt className="text-[13.5px] text-ink-500 sm:col-span-3">{a.issuer}</dt>
-                <dd className="text-[15px] font-medium leading-snug text-ink sm:col-span-5">
+                <dd className="text-base font-medium leading-snug text-ink sm:col-span-5">
                   {a.doc}
                 </dd>
                 <dd className="font-mono text-[13px] text-ink-700 sm:col-span-2">
@@ -134,7 +134,7 @@ export default function Revize() {
 
       {/* Obsah revize jako číslované články, s čísly v levém okraji. */}
       <section className="shell py-14 lg:py-20">
-        <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+        <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
           Co revize obsahuje
         </h2>
 
@@ -153,7 +153,7 @@ export default function Revize() {
                   {c.items.map((item) => (
                     <li
                       key={item}
-                      className="max-w-[56ch] text-[14.5px] leading-[1.65] text-ink-700"
+                      className="max-w-[56ch] text-base leading-[1.65] text-ink-700"
                     >
                       {item}
                     </li>
@@ -167,21 +167,21 @@ export default function Revize() {
 
       <section className="border-t border-line">
         <div className="shell py-14 lg:py-16">
-          <h2 className="text-[1.35rem] font-semibold tracking-[-0.015em] text-ink">
+          <h2 className="text-[1.5rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink">
             Kdy revizi potřebujete
           </h2>
           <div className="mt-8 grid gap-x-14 gap-y-8 sm:grid-cols-2">
             {occasions.map((o) => (
               <div key={o.title}>
-                <h3 className="text-[15.5px] font-semibold text-ink">{o.title}</h3>
-                <p className="mt-2 max-w-[44ch] text-[14.5px] leading-[1.7] text-ink-700">
+                <h3 className="text-base font-semibold text-ink">{o.title}</h3>
+                <p className="mt-2 max-w-[44ch] text-base leading-[1.65] text-ink-700">
                   {o.text}
                 </p>
               </div>
             ))}
           </div>
 
-          <p className="mt-12 max-w-[60ch] border-l-2 border-signal pl-5 text-[14.5px] leading-[1.7] text-ink-700">
+          <p className="mt-12 max-w-[60ch] border-l-2 border-signal pl-5 text-base leading-[1.65] text-ink-700">
             Lhůtu pravidelné revize nelze určit obecně. Vychází z protokolu
             o určení vnějších vlivů, tedy z prostředí, ve kterém zařízení
             pracuje. Řekněte nám typ provozu a lhůtu pro váš objekt ověříme.

@@ -27,7 +27,7 @@ export function DataTable({
       <ul className="sm:hidden">
         {rows.map((row, i) => (
           <li key={i} className="border-t border-line py-4 last:border-b">
-            <p className="text-[15px] font-medium leading-snug text-ink">
+            <p className="text-base font-medium leading-snug text-ink">
               {row[titleIndex]}
             </p>
             <dl className="mt-2.5 space-y-1.5">

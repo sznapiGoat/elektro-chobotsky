@@ -86,7 +86,7 @@ export function SiteHeader() {
           <Link href="/" className="-my-2 flex items-baseline gap-3 py-2">
             <span
               className={cn(
-                "text-[15px] font-semibold tracking-[-0.01em] transition-colors",
+                "font-display text-[17px] font-semibold tracking-[-0.015em] transition-colors",
                 overlay ? "text-white" : "text-ink"
               )}
             >
@@ -187,7 +187,7 @@ export function SiteHeader() {
       {open ? (
         <div className="fixed inset-0 z-40 overflow-y-auto bg-paper lg:hidden">
           <div className="shell flex h-16 items-center justify-between border-b border-line">
-            <span className="text-[15px] font-semibold text-ink">{site.name}</span>
+            <span className="text-base font-semibold text-ink">{site.name}</span>
             <button
               type="button"
               onClick={() => setOpen(false)}
@@ -211,7 +211,7 @@ export function SiteHeader() {
                       <li key={f.slug}>
                         <Link
                           href={`/${f.slug}`}
-                          className="block py-2.5 pl-4 text-[15px] text-ink-700"
+                          className="block py-2.5 pl-4 text-base text-ink-700"
                         >
                           {f.title}
                         </Link>

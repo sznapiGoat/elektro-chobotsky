@@ -54,10 +54,10 @@ export default function OchranaOsobnichUdaju() {
     <>
       <section className="border-b border-line">
         <div className="shell pb-10 pt-8">
-          <h1 className="max-w-[24ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-ink sm:text-[2.4rem]">
+          <h1 className="max-w-[24ch] text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.035em] text-ink sm:text-[3.5rem]">
             Ochrana osobních údajů
           </h1>
-          <p className="mt-6 max-w-measure text-[16px] leading-[1.75] text-ink-700">
+          <p className="mt-6 max-w-measure text-[16px] leading-[1.65] text-ink-700">
             Krátce a bez právničiny. Web nesbírá nic na pozadí, zpracováváme
             jen to, co nám sami napíšete do poptávky.
           </p>
@@ -68,12 +68,12 @@ export default function OchranaOsobnichUdaju() {
         <div className="max-w-[64ch] space-y-12">
           {blocks.map((b) => (
             <section key={b.heading}>
-              <h2 className="text-[1.2rem] font-semibold tracking-[-0.015em] text-ink">
+              <h2 className="text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.015em] text-ink">
                 {b.heading}
               </h2>
               <div className="mt-4 space-y-4">
                 {b.paragraphs.map((p) => (
-                  <p key={p} className="text-[15.5px] leading-[1.75] text-ink-700">
+                  <p key={p} className="text-base leading-[1.65] text-ink-700">
                     {p}
                   </p>
                 ))}
@@ -81,7 +81,7 @@ export default function OchranaOsobnichUdaju() {
             </section>
           ))}
 
-          <p className="border-l-2 border-signal pl-5 text-[14.5px] leading-[1.7] text-ink-700">
+          <p className="border-l-2 border-signal pl-5 text-base leading-[1.65] text-ink-700">
             K přeposlání poptávky používáme službu Resend. Zpráva u ní projde
             jen tranzitem, neukládá se do žádného dalšího systému a nepoužívá
             se k ničemu jinému než k odpovědi.

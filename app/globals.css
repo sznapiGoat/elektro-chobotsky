@@ -16,12 +16,12 @@
   }
 
   ::selection {
-    background-color: #f4e7e5;
-    color: #131a20;
+    background-color: #f6e6e4;
+    color: #10141a;
   }
 
   :focus-visible {
-    outline: 2px solid #a82f26;
+    outline: 2px solid #c0342b;
     outline-offset: 2px;
   }
 
@@ -29,6 +29,7 @@
   h1,
   h2,
   h3 {
+    @apply font-display;
     text-wrap: balance;
   }
 
@@ -73,8 +74,13 @@
     }
   }
 
+  /* Nadpis sekce. Jedna velikost pro celý web, ať mají sekce stejný rytmus. */
+  .h-section {
+    @apply text-[2rem] font-semibold leading-[1.04] tracking-[-0.03em] text-ink sm:text-[2.5rem];
+  }
+
   .prose-list p {
-    @apply text-[15.5px] leading-[1.75] text-ink-700;
+    @apply text-base leading-[1.65] text-ink-700;
   }
 
   .prose-list p + p {

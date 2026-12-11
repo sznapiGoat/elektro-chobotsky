@@ -26,7 +26,7 @@ export function FaqList({ items }: { items: Faq[] }) {
               >
                 <span
                   className={cn(
-                    "max-w-[52ch] text-[15.5px] font-medium leading-snug transition-colors",
+                    "max-w-[52ch] text-base font-medium leading-snug transition-colors",
                     isOpen ? "text-ink" : "text-ink-700 hover:text-ink"
                   )}
                 >
@@ -35,7 +35,7 @@ export function FaqList({ items }: { items: Faq[] }) {
                 <span
                   aria-hidden
                   className={cn(
-                    "shrink-0 font-mono text-[15px] transition-transform duration-300 ease-out",
+                    "shrink-0 font-mono text-base transition-transform duration-300 ease-out",
                     isOpen ? "rotate-45 text-signal" : "text-ink-300"
                   )}
                 >
@@ -54,7 +54,7 @@ export function FaqList({ items }: { items: Faq[] }) {
                   transition={{ duration: reduce ? 0 : 0.24, ease: [0.16, 1, 0.3, 1] }}
                   className="overflow-hidden"
                 >
-                  <p className="max-w-[62ch] pb-5 text-[15px] leading-[1.7] text-ink-700">
+                  <p className="max-w-[62ch] pb-5 text-base leading-[1.65] text-ink-700">
                     {item.a}
                   </p>
                 </motion.div>
