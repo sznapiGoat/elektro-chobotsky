@@ -77,15 +77,15 @@ export default function Home() {
               Všech {allPhotos.length} fotografií
             </Link>
           </div>
-          {/* Šest snímků v jednom pásu: na telefonu 3 × 2, na desktopu 2 × 3, nic nezbyde samo. */}
+          {/* Šest snímků, které nejsou v úvodním přehrávači. Na telefonu 3 × 2, na desktopu 2 × 3. */}
           <PhotoBand
             files={[
-              "pekarstvi-prodejna",
-              "jidelna-zs-01",
-              "truhlarska-dilna",
-              "rozvadec-jistice",
               "bowling-herna",
-              "sal-hvezdny-podhled",
+              "truhlarska-dilna",
+              "sklad-plosina",
+              "pekarstvi-vyrobna",
+              "detail-tramy",
+              "rozvadece-provoz",
             ]}
           />
         </Reveal>

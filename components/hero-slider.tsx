@@ -9,7 +9,6 @@ import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 const INTERVAL = 7000;
-const FALLBACK_TINT = "19 26 32";
 
 export function HeroSlider() {
   const reduce = useReducedMotion();
@@ -31,6 +30,20 @@ export function HeroSlider() {
   const go = (dir: 1 | -1) =>
     setIndex((i) => (i + dir + heroSlides.length) % heroSlides.length);
 
+  // Na telefonu se popisky nevejdou, pás se posune na aktivní.
+  // Jen vodorovně uvnitř pásu, stránka se neposune.
+  const captionsRef = React.useRef<HTMLUListElement>(null);
+
+  React.useEffect(() => {
+    const list = captionsRef.current;
+    const item = list?.children[index] as HTMLElement | undefined;
+    if (!list || !item) return;
+    list.scrollTo({
+      left: item.offsetLeft,
+      behavior: reduce ? "auto" : "smooth",
+    });
+  }, [index, reduce]);
+
   // Stahují se jen snímky, které uživatel viděl, plus jeden dopředu.
   // Bez toho si první obrazovka vezme všech pět fotografií naráz.
   const [loaded, setLoaded] = React.useState<number[]>([0, 1]);
@@ -44,63 +57,56 @@ export function HeroSlider() {
     );
   }, [index]);
 
-  const tint = heroSlides[index].tint ?? FALLBACK_TINT;
-
   return (
     <section
       // Hero sahá až pod hlavičku, aby první obrazovka byla jedno barevné pole.
-      className="on-dark relative isolate -mt-16 overflow-hidden transition-colors duration-700 ease-out"
-      style={{ backgroundColor: `rgb(${tint})` }}
+      className="on-dark relative isolate -mt-16 overflow-hidden bg-ink"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocusCapture={() => setPaused(true)}
       onBlurCapture={() => setPaused(false)}
     >
       <div className="relative h-[calc(min(82vh,700px)+4rem)] min-h-[544px] w-full">
-        {heroSlides.map((slide, i) => {
-          const slideTint = slide.tint ?? FALLBACK_TINT;
-          return (
-            <div
-              key={slide.file}
-              aria-hidden={i !== index}
-              className={cn(
-                "absolute inset-0 transition-opacity duration-700 ease-out",
-                i === index ? "opacity-100" : "opacity-0"
-              )}
-            >
-              {loaded.includes(i) ? (
-                <Image
-                  src={`/foto/${slide.file}.jpg`}
-                  alt={i === index ? slide.alt : ""}
-                  fill
-                  priority={i === 0}
-                  fetchPriority={i === 0 ? "high" : "low"}
-                  sizes="100vw"
-                  className="object-cover"
-                />
-              ) : null}
-              {/* Zástin má barvu odvozenou z téhle fotografie. */}
-              <div
-                className="absolute inset-0"
-                style={{
-                  backgroundImage: `linear-gradient(100deg, rgb(${slideTint} / 0.94) 0%, rgb(${slideTint} / 0.8) 42%, rgb(${slideTint} / 0.4) 100%)`,
-                }}
+        {heroSlides.map((slide, i) => (
+          <div
+            key={slide.file}
+            aria-hidden={i !== index}
+            className={cn(
+              "absolute inset-0 transition-opacity duration-700 ease-out",
+              i === index ? "opacity-100" : "opacity-0"
+            )}
+          >
+            {loaded.includes(i) ? (
+              <Image
+                src={`/foto/${slide.file}.jpg`}
+                alt={i === index ? slide.alt : ""}
+                fill
+                priority={i === 0}
+                fetchPriority={i === 0 ? "high" : "low"}
+                sizes="100vw"
+                className="object-cover"
               />
-              <div
-                className="absolute inset-x-0 top-0 h-40"
-                style={{
-                  backgroundImage: `linear-gradient(to bottom, rgb(${slideTint} / 0.85), rgb(${slideTint} / 0))`,
-                }}
-              />
-              <div
-                className="absolute inset-x-0 bottom-0 h-1/2"
-                style={{
-                  backgroundImage: `linear-gradient(to top, rgb(${slideTint} / 0.92), rgb(${slideTint} / 0))`,
-                }}
-              />
-            </div>
-          );
-        })}
+            ) : null}
+          </div>
+        ))}
+
+        {/*
+          Zástin jen tam, kde je text: vlevo pod nadpisem, nahoře pod hlavičkou
+          a dole pod ovládáním. Pravá část fotografie zůstává čistá.
+          Na telefonu text zabírá celou šířku, proto je zástin rovnoměrnější.
+        */}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(19_26_32/0.55)_0%,rgb(19_26_32/0.62)_45%,rgb(19_26_32/0.82)_100%)] sm:bg-[linear-gradient(100deg,rgb(19_26_32/0.82)_0%,rgb(19_26_32/0.6)_38%,rgb(19_26_32/0.12)_72%,rgb(19_26_32/0)_100%)]"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-ink/60 to-transparent"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink/75 to-transparent"
+        />
 
         <div className="relative flex h-full flex-col justify-between">
           <div className="shell flex flex-1 items-center pt-24">
@@ -168,7 +174,9 @@ export function HeroSlider() {
                 </span>
               </div>
 
-              <ul className="-mx-1 flex min-w-0 snap-x max-sm:[mask-image:linear-gradient(to_right,#000_80%,transparent)] gap-x-6 overflow-x-auto px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <ul
+                ref={captionsRef}
+                className="relative -mx-1 flex min-w-0 snap-x max-sm:pr-[50%] max-sm:[mask-image:linear-gradient(to_right,#000_80%,transparent)] gap-x-6 overflow-x-auto px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 {heroSlides.map((slide, i) => (
                   <li key={slide.file} className="shrink-0 snap-start">
                     <button
