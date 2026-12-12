@@ -33,12 +33,12 @@ export function SiteFooter() {
           <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Obory
           </h2>
-          <ul className="mt-4 space-y-2.5">
+          <ul className="mt-2">
             {fields.map((f) => (
               <li key={f.slug}>
                 <Link
                   href={`/${f.slug}`}
-                  className="block py-1 text-[13.5px] text-ink-700 transition-colors hover:text-signal"
+                  className="flex min-h-11 items-center text-[13.5px] text-ink-700 transition-colors hover:text-signal"
                 >
                   {f.title}
                 </Link>
@@ -51,12 +51,12 @@ export function SiteFooter() {
           <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Stránky
           </h2>
-          <ul className="mt-4 space-y-2.5">
+          <ul className="mt-2">
             {[...pages, { label: "Ochrana osobních údajů", href: "/ochrana-osobnich-udaju" }].map((p) => (
               <li key={p.href}>
                 <Link
                   href={p.href}
-                  className="block py-1 text-[13.5px] text-ink-700 transition-colors hover:text-signal"
+                  className="flex min-h-11 items-center text-[13.5px] text-ink-700 transition-colors hover:text-signal"
                 >
                   {p.label}
                 </Link>
@@ -71,13 +71,13 @@ export function SiteFooter() {
           </h2>
           <a
             href={site.phoneHref}
-            className="mt-4 block font-mono text-xl text-ink transition-colors hover:text-signal"
+            className="mt-2 flex min-h-11 items-center font-mono text-xl text-ink transition-colors hover:text-signal"
           >
             {site.phone}
           </a>
           <a
             href={`mailto:${site.email}`}
-            className="mt-2 block break-all text-[13.5px] text-ink-700 transition-colors hover:text-signal"
+            className="flex min-h-11 items-center break-all text-[13.5px] text-ink-700 transition-colors hover:text-signal"
           >
             {site.email}
           </a>
@@ -86,7 +86,7 @@ export function SiteFooter() {
             href={site.googleProfile}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-block text-[13.5px] text-ink-700 underline decoration-line-strong underline-offset-4 transition-colors hover:text-signal"
+            className="mt-2 inline-flex min-h-11 items-center text-[13.5px] text-ink-700 underline decoration-line-strong underline-offset-4 transition-colors hover:text-signal"
           >
             Profil na Google Maps
           </a>
