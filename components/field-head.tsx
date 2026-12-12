@@ -11,8 +11,8 @@ export function FieldHead({
   return (
     <section className="border-b border-line">
       <div className="shell pb-12 pt-8 lg:pb-16">
-        <p className="font-mono text-[11.5px] text-ink-500">
-          <Link href="/nabidka-sluzeb" className="transition-colors hover:text-signal">
+        <p className="flex items-center font-mono text-[11.5px] text-ink-500">
+          <Link href="/nabidka-sluzeb" className="inline-flex min-h-11 items-center transition-colors hover:text-signal">
             Nabídka služeb
           </Link>
           <span className="px-2 text-ink-300">/</span>
