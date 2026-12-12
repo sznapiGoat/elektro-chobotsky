@@ -26,7 +26,8 @@ export function CallBar() {
   const shown = !onHome || past;
 
   return (
-    <div
+    <aside
+      aria-label="Rychlý kontakt"
       aria-hidden={!shown}
       className={cn(
         "fixed inset-x-0 bottom-0 z-30 border-t border-line bg-paper/95 backdrop-blur-[2px] transition-transform duration-200 ease-out motion-reduce:transition-none lg:hidden",
@@ -51,6 +52,6 @@ export function CallBar() {
           Napsat
         </Link>
       </div>
-    </div>
+    </aside>
   );
 }
